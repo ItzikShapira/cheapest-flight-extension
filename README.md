@@ -1,27 +1,22 @@
-# הטיסה הכי זולה — אב־טיפוס תוסף כרום
+# Cheapest Flight Finder — Chrome Extension
 
-## התקנה
-1. פתחו בכרום: chrome://extensions
-2. הפעילו "מצב מפתח" (Developer mode)
-3. לחצו "טען תוסף שלא נארז" (Load unpacked)
-4. בחרו את התיקייה flight-extension-prototype
+A Chrome extension prototype that helps compare and find cheaper flights while searching.
 
-## מה עובד עכשיו
-- חיפוש לפי קודי שדות תעופה, תאריכים ונוסעים
-- פתיחת השוואה חיה בגוגל טיסות, Skyscanner, KAYAK ו-momondo
-- שמירת החיפוש האחרון והעדפות מזוודה / שבת / התראת מחיר
-- כפתור צף באתרי טיסות
+## Installation
+1. Click **Code** -> **Download ZIP** on this repository, then extract the folder.
+2. Open Chrome and go to `chrome://extensions`.
+3. Enable **Developer mode**.
+4. Click **Load unpacked** and select the extracted extension folder.
 
-## שלב הבא למוצר אמיתי
-חיבור API טיסות (למשל Travelpayouts / Amadeus / שותפות Skyscanner) כדי להציג ולדרג מחירים סופיים בתוך התוסף, כולל מזוודה ועמלות, בלי לפתוח טאבים.
+## What Works Now
+- Search by airport codes, dates, and passengers
+- Live comparison launch across Google Flights, Skyscanner, KAYAK, and momondo
+- Saving the last search and baggage preferences (Shabbat / price alert)
+- Floating button on flight websites
 
-## גרסה 0.2
-- הצעת הזזת תאריכים ±3 ימים, כל אפשרות נפתחת להשוואה חיה
-- בדיקת שדות תעופה קרובים
-- בדיקת הלוך וחזור ככרטיסים נפרדים (לפעמים זול משמעותית)
-- חיפוש דילים בקבוצות פייסבוק ובגוגל (קבוצות פרטיות דורשות חברות והתחברות של המשתמש)
+## Next Step for a Real Product
+Integrating a flight API (e.g., Amadeus / Travelpayouts / Skyscanner partnerships) to display and rank final prices inside the extension — including baggage and fees — without opening extra tabs.
 
-## גרסה 0.3 — בתוך חיפוש גוגל
-- כשמחפשים טיסה בגוגל או נכנסים לגוגל טיסות, מופיע חלון "האופציה הכי טובה"
-- החלון סורק את המחירים שמופיעים בדף ומציג את הנמוך ביותר
-- כפתורים: השוואה מול כל האתרים, תאריך זול יותר, חיפוש דיל בקבוצות
+## v0.2 Ideas
+- Suggesting ±3 day date shifts, opening every option for live comparison
+- Checking nearby airports
