@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "הטיסה הכי זולה",
+  "version": "1.2.0",
+  "description": "מחפש את הטיסה הזולה ביותר לחבילה שחיפשתם בגוגל, בכל האתרים, גם בתאריך אחר ובשדות קרובים.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "הטיסה הכי זולה",
+    "default_icon": "icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/search*",
+        "*://www.google.co.il/search*",
+        "*://www.google.com/travel/flights*",
+        "*://www.skyscanner.co.il/*",
+        "*://www.skyscanner.com/*",
+        "*://www.kayak.com/*",
+        "*://www.momondo.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://lowest.flights/*"
+  ]
+}

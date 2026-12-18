@@ -1,0 +1,29 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<style>
+body{font-family:Arial,sans-serif;width:340px;margin:0;padding:18px;background:#f4f8ff;color:#10233f}
+h1{font-size:22px;margin:0 0 4px}.sub{color:#5b6b82;font-size:13px;margin-bottom:14px}
+label{font-size:13px;font-weight:bold;display:block;margin-top:10px}
+input{width:100%;box-sizing:border-box;padding:10px;border:1px solid #c9d6ea;border-radius:10px;margin-top:4px;font-size:15px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;gap:8px;align-items:center;font-weight:normal}.check input{width:auto}
+button{width:100%;padding:13px;border:0;border-radius:12px;background:#1266e3;color:white;font-size:16px;font-weight:bold;margin-top:16px;cursor:pointer}
+button:hover{background:#0b52bd}.note{background:#fff;border:1px solid #dbe6f5;border-radius:12px;padding:11px;font-size:13px;line-height:1.5;margin-top:14px}
+#saved{color:#17633a;font-size:13px;margin-top:8px;min-height:18px}
+</style></head><body>
+<h1>✈️ הטיסה הכי זולה</h1><div class="sub">חיפוש אחד, השוואה בכמה אתרים, בלי הפתעות במחיר הסופי.</div>
+<div class="row"><div><label>מאיפה</label><input id="from" value="TLV" placeholder="TLV"></div>
+<div><label>לאן</label><input id="to" value="KRK" placeholder="KRK"></div></div>
+<div class="row"><div><label>יציאה</label><input id="depart" type="date"></div>
+<div><label>חזרה</label><input id="return" type="date"></div></div>
+<label>נוסעים</label><input id="passengers" type="number" min="1" max="9" value="1">
+<label class="check"><input id="bag" type="checkbox" checked> כולל מזוודה לבטן המטוס</label>
+<label class="check"><input id="shabbat" type="checkbox" checked> בלי טיסות בשבת</label>
+<label class="check"><input id="alert" type="checkbox"> שמור והתריע כשהמחיר יורד</label>
+<label>מפתח מחירים (Travelpayouts, פעם אחת)</label><input id="token" placeholder="הדביקו כאן את המפתח"><button id="search">מצא והשווה מחירים</button><div id="saved"></div>
+<label class="check"><input id="flex" type="checkbox" checked> הצע שינוי תאריכים קטן (±3 ימים) למחיר זול יותר</label>
+<label class="check"><input id="nearby" type="checkbox" checked> בדוק גם שדות תעופה קרובים</label>
+<label class="check"><input id="split" type="checkbox" checked> בדוק הלוך וחזור ככרטיסים נפרדים</label>
+<button id="groups" style="background:#7a3ff2">חפש דילים בקבוצות</button>
+<div id="flexBox"></div>
+<div class="note"><b>בודקים מחיר סופי:</b> כרטיס + מזוודה + מושב + עמלת תשלום. התוסף בודק גם הזזת תאריכים, שדות קרובים וכרטיסים נפרדים — שלוש הדרכים שבאמת מורידות מחיר. חיפוש קבוצות פותח חיפושי דילים בפייסבוק ובגוגל. בשלב הבא מחברים API כדי לדרג הכול אוטומטית בתוך התוסף.</div>
+<script src="popup.js"></script></body></html>
